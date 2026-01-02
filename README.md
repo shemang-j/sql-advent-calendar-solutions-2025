@@ -1,2 +1,9 @@
-# sql-advent-calendar-solutions-2025
-A complete 24 day's daily SQL challenges to light up the calendar! A new challenge will be unlocked every day at 12PM EST. The questions are of random difficulty.
+# SQL Advent Calendar 2025
+
+This repository contains my solutions to Interview Master's 24-day SQL Advent Calendar challenge.
+
+## About the Challenge
+
+The SQL Advent Calendar is a festive coding challenge featuring 24 days of SQL problems, hosted by Interview Master.
+
+Learn more at [interviewmaster.ai/advent](https://www.interviewmaster.ai/advent)
